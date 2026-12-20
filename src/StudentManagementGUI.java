@@ -14,7 +14,7 @@ public class StudentManagementGUI extends JFrame {
     private static final String USER = "root";
 
     // Replace with your own MySQL root password
-    private static final String PASSWORD = "Karthi1234";
+    private static final String PASSWORD = "YOUR_ACTUAL_MYSQL_PASSWORD";
 
     // STARLIGHT BLUE THEME
 
