@@ -26,6 +26,12 @@ A Java-based Student Management System developed using **Java Swing, JDBC, and M
 - IntelliJ IDEA
 - MySQL Connector/J
 
+## Application Screenshot
+
+### Dashboard
+
+![Student Management System Dashboard](Screenshot 1 – Main Dashboard.png)
+
 ## Database Setup
 
 Create a MySQL database:
