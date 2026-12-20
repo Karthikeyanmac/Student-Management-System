@@ -30,7 +30,7 @@ A Java-based Student Management System developed using **Java Swing, JDBC, and M
 
 ### Dashboard
 
-![Student Management System Dashboard](Screenshot 1 – Main Dashboard.png)
+![Student Management System Dashboard]([Screenshot 1 – Main Dashboard.png](https://github.com/Karthikeyanmac/Student-Management-System/blob/main/Screenshot/Screenshot%201%20%E2%80%93%20Main%20Dashboard.png))
 
 ## Database Setup
 
